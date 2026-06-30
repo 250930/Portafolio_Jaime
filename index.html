@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portafolio one-page de Jaime Andrés Naranjo Pinzón, Frontend & Web Designer y estudiante de Desarrollo de Software." />
+    <meta name="author" content="Jaime Andrés Naranjo Pinzón" />
+    <meta name="theme-color" content="#07070b" />
+
+    <meta property="og:title" content="Jaime Andrés Naranjo Pinzón | Frontend Portfolio" />
+    <meta property="og:description" content="Portafolio cyber-luxury con proyectos frontend, diseño web, IA universitaria, Python, SQL y UI/UX." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Jaime Andrés Naranjo Pinzón | Frontend Portfolio" />
+    <meta name="twitter:description" content="Portafolio one-page de Jaime Andrés Naranjo Pinzón: Frontend, Web Design, JavaScript, Python, SQL y UI/UX." />
+
+    <title>Jaime Andrés Naranjo Pinzón | Frontend Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+
+    <script id="structured-data-jsonld" type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Jaime Andrés Naranjo Pinzón | Frontend Portfolio",
+        "description": "Portafolio one-page de Jaime Andrés Naranjo Pinzón, Frontend & Web Designer y estudiante de Desarrollo de Software.",
+        "url": "__SITE_URL__"
+      }
+    </script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+    <!-- @section: site-header -->
+    <header class="header" id="inicio">
+      <nav class="nav container" aria-label="Navegación principal">
+        <a class="nav__brand" href="#inicio" aria-label="Ir al inicio">
+          <span class="nav__brand-mark" aria-hidden="true"></span>
+          <span class="nav__brand-text">jaime.dev</span>
+        </a>
+
+        <button class="nav__toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+          <span class="nav__toggle-line"></span>
+          <span class="nav__toggle-line"></span>
+          <span class="nav__toggle-line"></span>
+        </button>
+
+        <ul class="nav__list" id="menu-principal">
+          <li class="nav__item"><a class="nav__link" href="#sobre-mi">Sobre mí</a></li>
+          <li class="nav__item"><a class="nav__link" href="#proyectos">Proyectos</a></li>
+          <li class="nav__item"><a class="nav__link" href="#habilidades">Habilidades</a></li>
+          <li class="nav__item"><a class="nav__link" href="#contacto">Contacto</a></li>
+        </ul>
+
+        <a class="nav__cta" href="mailto:jaime.naranjo@example.com">Hablemos</a>
+      </nav>
+    </header>
+
+    <main class="main" id="contenido">
+      <!-- @section: hero -->
+      <section class="hero section" aria-labelledby="hero-title">
+        <div class="hero__grid container">
+          <div class="hero__content reveal">
+            <p class="section-kicker">Frontend Developer & Web Designer</p>
+            <h1 class="hero__title" id="hero-title">
+              Jaime Andrés<br />
+              <span>Naranjo Pinzón</span>
+            </h1>
+            <p class="hero__subtitle">Construyendo experiencias web limpias, precisas y memorables con código moderno, diseño visual y mentalidad de producto.</p>
+
+            <div class="hero__actions" aria-label="Acciones principales">
+              <a class="button button--primary" href="#proyectos">
+                <span>Ver proyectos</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <a class="button button--ghost" href="#contacto">
+                <span>Contactar</span>
+                <span aria-hidden="true">✦</span>
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero__panel reveal" aria-label="Resumen profesional">
+            <div class="hero__orb" aria-hidden="true"></div>
+            <div class="hero__metric">
+              <strong>3+</strong>
+              <span>proyectos clave</span>
+            </div>
+            <div class="hero__metric">
+              <strong>8+</strong>
+              <span>tecnologías</span>
+            </div>
+            <div class="hero__metric">
+              <strong>UI</strong>
+              <span>detalle visual</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- @section: about -->
+      <section class="about section" id="sobre-mi" aria-labelledby="about-title">
+        <div class="about__grid container">
+          <div class="about__visual reveal" aria-hidden="true">
+            <!-- Reemplaza este bloque por una imagen optimizada si lo deseas:
+                 /images/profile-jaime.webp, tamaño sugerido 900x900, formato WebP/AVIF. -->
+            <div class="identity-card">
+              <span class="identity-card__initials">JN</span>
+              <span class="identity-card__role">Frontend Developer</span>
+              <span class="identity-card__corner identity-card__corner--top"></span>
+              <span class="identity-card__corner identity-card__corner--bottom"></span>
+            </div>
+          </div>
+
+          <div class="about__content reveal">
+            <p class="section-kicker">Sobre mí</p>
+            <h2 class="section-title" id="about-title">Ideas digitales con precisión visual.</h2>
+            <p> Soy <strong>Frontend & Web Designer</strong> y estudiante de <strong>Desarrollo de Software</strong>. Me interesa crear interfaces elegantes, accesibles y con una experiencia fluida desde el primer scroll.</p>
+            <p> Trabajo en la intersección entre diseño UI/UX, código semántico y soluciones reales: desde plataformas universitarias con integraciones de IA hasta aplicaciones de escritorio con Python y bases de datos.</p>
+
+            <ul class="about__tags" aria-label="Enfoques de trabajo">
+              <li class="about__tag">UI/UX Design</li>
+              <li class="about__tag">Frontend Development</li>
+              <li class="about__tag">Responsive Layouts</li>
+              <li class="about__tag">BEM Architecture</li>
+              <li class="about__tag">Clean Code</li>
+              <li class="about__tag">Database Logic</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- @section: projects -->
+      <section class="projects section" id="proyectos" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-kicker">Proyectos seleccionados</p>
+            <h2 class="section-title" id="projects-title">Proyectos que definen mi perfil.</h2>
+          </div>
+
+          <div class="projects__grid">
+            <article class="project-card project-card--featured reveal">
+              <div class="project-card__media" aria-hidden="true">
+                <!-- Imagen sugerida: /images/campusmind-mentora-dashboard.webp, 1200x760, WebP. -->
+                <div class="project-visual project-visual--ai">
+                  <span class="project-visual__node"></span>
+                  <span class="project-visual__line project-visual__line--one"></span>
+                  <span class="project-visual__line project-visual__line--two"></span>
+                  <span class="project-visual__line project-visual__line--three"></span>
+                </div>
+              </div>
+              <div class="project-card__content">
+                <p class="project-card__eyebrow">Plataformas universitarias + IA</p>
+                <h3 class="project-card__title">CampusMind & Mentora</h3>
+                <p class="project-card__text">Concepto de ecosistema académico: CampusMind centraliza recursos universitarios y Mentora simula acompañamiento inteligente para aprendizaje, seguimiento y orientación personalizada.</p>
+                <ul class="project-card__tags" aria-label="Tecnologías usadas">
+                  <li>HTML5</li>
+                  <li>CSS BEM</li>
+                  <li>JavaScript</li>
+                  <li>AI UX</li>
+                </ul>
+                <div class="project-card__links">
+                  <a href="#contacto" aria-label="Solicitar información de CampusMind y Mentora">Case study</a>
+                  <a href="#contacto" aria-label="Solicitar demo de CampusMind y Mentora">Demo</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-card__media" aria-hidden="true">
+                <!-- Imagen sugerida: /images/uberx-spacex-interface.webp, 1200x760, WebP. -->
+                <div class="project-visual project-visual--orbit">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+              <div class="project-card__content">
+                <p class="project-card__eyebrow">High fidelity concept</p>
+                <h3 class="project-card__title">UberX x SpaceX</h3>
+                <p class="project-card__text">Proyecto web multipágina de alta fidelidad que imagina una experiencia de reservas orbitales con narrativa premium, diseño futurista y navegación clara.</p>
+                <ul class="project-card__tags" aria-label="Tecnologías usadas">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>Figma</li>
+                  <li>UX Writing</li>
+                </ul>
+                <div class="project-card__links">
+                  <a href="#contacto" aria-label="Solicitar detalles del proyecto UberX x SpaceX">Case study</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-card__media" aria-hidden="true">
+                <!-- Imagen sugerida: /images/python-inventory-app.webp, 1200x760, WebP. -->
+                <div class="project-visual project-visual--inventory">
+                  <span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+              <div class="project-card__content">
+                <p class="project-card__eyebrow">Desktop app</p>
+                <h3 class="project-card__title">Sistema de Inventario en Python</h3>
+                <p class="project-card__text">Aplicación de escritorio con Tkinter y SQLite3 para registrar, consultar y administrar productos con una estructura práctica orientada a datos.</p>
+                <ul class="project-card__tags" aria-label="Tecnologías usadas">
+                  <li>Python</li>
+                  <li>Tkinter</li>
+                  <li>SQLite3</li>
+                  <li>CRUD</li>
+                </ul>
+                <div class="project-card__links">
+                  <a href="#contacto" aria-label="Solicitar repositorio del sistema de inventario">Repositorio</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- @section: skills -->
+      <section class="skills section" id="habilidades" aria-labelledby="skills-title">
+        <div class="skills__grid container">
+          <div class="skills__content reveal">
+            <p class="section-kicker">Stack técnico</p>
+            <h2 class="section-title" id="skills-title">Tecnologías que uso para construir.</h2>
+            <p class="skills__intro">Combino estructura semántica, diseño visual, lógica de interfaz y fundamentos de bases de datos para crear experiencias web sólidas.</p>
+
+            <div class="skill-list" aria-label="Lista de habilidades principales">
+              <div class="skill-list__item" style="--level: 94%"><span>HTML5</span><strong>94%</strong></div>
+              <div class="skill-list__item" style="--level: 90%"><span>CSS3 + BEM</span><strong>90%</strong></div>
+              <div class="skill-list__item" style="--level: 82%"><span>JavaScript</span><strong>82%</strong></div>
+              <div class="skill-list__item" style="--level: 76%"><span>Python</span><strong>76%</strong></div>
+              <div class="skill-list__item" style="--level: 72%"><span>SQL · PostgreSQL / SQLite</span><strong>72%</strong></div>
+              <div class="skill-list__item" style="--level: 84%"><span>Figma · UI/UX</span><strong>84%</strong></div>
+              <div class="skill-list__item" style="--level: 78%"><span>Git</span><strong>78%</strong></div>
+            </div>
+          </div>
+
+          <aside class="toolbox reveal" aria-label="Herramientas y enfoque">
+            <article class="toolbox__panel">
+              <h3 class="toolbox__title">Herramientas</h3>
+              <ul class="toolbox__grid">
+                <li>VS Code</li>
+                <li>Figma</li>
+                <li>GitHub</li>
+                <li>Terminal</li>
+              </ul>
+            </article>
+
+            <article class="toolbox__panel toolbox__panel--accent">
+              <h3 class="toolbox__title">Enfoque</h3>
+              <p>Interfaces responsivas, accesibles, con jerarquía visual clara y arquitectura CSS mantenible.</p>
+            </article>
+          </aside>
+        </div>
+      </section>
+
+      <!-- @section: contact -->
+      <section class="contact section" id="contacto" aria-labelledby="contact-title">
+        <div class="contact__inner container reveal">
+          <p class="section-kicker">Contacto</p>
+          <h2 class="contact__title" id="contact-title">Construyamos algo grande.</h2>
+          <p class="contact__text">Estoy abierto a prácticas, oportunidades junior, proyectos freelance y colaboraciones donde pueda aportar diseño frontend, detalle visual y aprendizaje constante.</p>
+
+          <a class="contact__mail" href="mailto:jaime.naranjo@example.com">jaime.naranjo@example.com</a>
+
+          <ul class="contact__links" aria-label="Redes y enlaces profesionales">
+            <li><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+            <li><a href="#inicio">Resumen</a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- @section: footer -->
+    <footer class="footer">
+      <div class="footer__inner container">
+        <p>© <span id="current-year">2026</span> Jaime Andrés Naranjo Pinzón. Todos los derechos reservados.</p>
+        <p>Diseñado con HTML5 semántico, CSS3 BEM y JavaScript vanilla.</p>
+      </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Volver arriba">
+      <span aria-hidden="true">↑</span>
+    </button>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
