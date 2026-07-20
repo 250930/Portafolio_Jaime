@@ -14,28 +14,19 @@ if (currentYear) {
   currentYear.textContent = new Date().getFullYear();
 }
 
-const closeMenu = () => {
+const setMenuState = (isOpen) => {
   if (!navToggle || !navList) return;
-  navToggle.setAttribute("aria-expanded", "false");
-  navToggle.setAttribute("aria-label", "Abrir menú");
-  navList.classList.remove("is-open");
+  navToggle.setAttribute("aria-expanded", String(isOpen));
+  navToggle.setAttribute("aria-label", isOpen ? "Cerrar menú" : "Abrir menú");
+  navList.classList.toggle("is-open", isOpen);
 };
 
-const openMenu = () => {
-  if (!navToggle || !navList) return;
-  navToggle.setAttribute("aria-expanded", "true");
-  navToggle.setAttribute("aria-label", "Cerrar menú");
-  navList.classList.add("is-open");
-};
+const closeMenu = () => setMenuState(false);
 
 if (navToggle && navList) {
   navToggle.addEventListener("click", () => {
     const isExpanded = navToggle.getAttribute("aria-expanded") === "true";
-    if (isExpanded) {
-      closeMenu();
-    } else {
-      openMenu();
-    }
+    setMenuState(!isExpanded);
   });
 }
 

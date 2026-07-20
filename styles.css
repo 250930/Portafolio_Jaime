@@ -20,6 +20,10 @@
   --color-metal: #7d859b;
   --shadow-luxury: 0 24px 70px rgba(0, 0, 0, 0.55);
   --shadow-red: 0 0 32px rgba(255, 18, 63, 0.2);
+  --color-red-hint: rgba(255, 18, 63, 0.08);
+  --grid-lines:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px);
   --radius-xs: 0.45rem;
   --radius-sm: 0.75rem;
   --radius-md: 1.15rem;
@@ -174,6 +178,13 @@ strong {
   margin-bottom: clamp(2rem, 6vw, 4.25rem);
 }
 
+/* Shared surface used by elevated glass panels/cards. */
+.surface-panel {
+  border: 1px solid var(--color-line-strong);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-luxury);
+}
+
 .skip-link {
   position: fixed;
   top: 0.8rem;
@@ -270,10 +281,7 @@ strong {
   gap: 0.35rem;
   margin: 0;
   padding: 1rem;
-  border: 1px solid var(--color-line-strong);
-  border-radius: var(--radius-md);
   background: rgba(10, 12, 18, 0.96);
-  box-shadow: var(--shadow-luxury);
   list-style: none;
   transform: translateY(-1rem);
   visibility: hidden;
@@ -303,7 +311,7 @@ strong {
 .nav__link:hover,
 .nav__link:focus-visible,
 .nav__link.is-active {
-  background: rgba(255, 18, 63, 0.08);
+  background: var(--color-red-hint);
   color: var(--color-text);
   outline: none;
 }
@@ -418,7 +426,7 @@ strong {
 .button--ghost:hover,
 .button--ghost:focus-visible {
   border-color: var(--color-red);
-  background: rgba(255, 18, 63, 0.08);
+  background: var(--color-red-hint);
 }
 
 .hero__panel {
@@ -426,12 +434,9 @@ strong {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   overflow: hidden;
-  border: 1px solid var(--color-line-strong);
-  border-radius: var(--radius-md);
   background:
     linear-gradient(180deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.012)),
     rgba(12, 16, 25, 0.86);
-  box-shadow: var(--shadow-luxury);
 }
 
 .hero__orb {
@@ -497,11 +502,8 @@ strong {
   aspect-ratio: 1;
   place-items: center;
   overflow: hidden;
-  border: 1px solid var(--color-line-strong);
-  border-radius: var(--radius-md);
   background:
-    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    var(--grid-lines),
     linear-gradient(145deg, rgba(21, 27, 41, 0.95), rgba(10, 12, 18, 0.92));
   background-size: 24px 24px, 24px 24px, auto;
   box-shadow: var(--shadow-luxury), inset 0 0 50px rgba(255, 255, 255, 0.035);
@@ -576,10 +578,7 @@ strong {
 .project-card {
   display: grid;
   overflow: hidden;
-  border: 1px solid var(--color-line-strong);
-  border-radius: var(--radius-md);
   background: linear-gradient(180deg, rgba(255, 255, 255, 0.042), rgba(255, 255, 255, 0.014));
-  box-shadow: var(--shadow-luxury);
 }
 
 .project-card__media {
@@ -662,8 +661,7 @@ strong {
   min-height: 230px;
   overflow: hidden;
   background:
-    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    var(--grid-lines),
     radial-gradient(circle at 50% 38%, rgba(255, 18, 63, 0.18), transparent 36%),
     #0b1019;
   background-size: 28px 28px, 28px 28px, auto, auto;
@@ -822,10 +820,7 @@ strong {
 
 .toolbox__panel {
   padding: clamp(1.1rem, 4vw, 1.6rem);
-  border: 1px solid var(--color-line-strong);
-  border-radius: var(--radius-md);
   background: var(--color-surface-glass);
-  box-shadow: var(--shadow-luxury);
 }
 
 .toolbox__panel--accent {
