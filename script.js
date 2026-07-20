@@ -100,16 +100,31 @@ const observerOptions = {
   rootMargin: "0px 0px -6% 0px",
 };
 
-const revealObserver = new IntersectionObserver((entries, observer) => {
-  entries.forEach((entry) => {
-    if (!entry.isIntersecting) return;
-    entry.target.classList.add("is-visible");
-    observer.unobserve(entry.target);
-  });
-}, observerOptions);
+const revealImmediately = () => {
+  revealElements.forEach((element) => element.classList.add("is-visible"));
+  skillBars.forEach((bar) => bar.classList.add("is-visible"));
+};
 
-revealElements.forEach((element) => revealObserver.observe(element));
-skillBars.forEach((bar) => revealObserver.observe(bar));
+if (typeof IntersectionObserver === "undefined") {
+  // Fail open: without the observer, reveal content instead of leaving it hidden.
+  revealImmediately();
+} else {
+  try {
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      });
+    }, observerOptions);
+
+    revealElements.forEach((element) => revealObserver.observe(element));
+    skillBars.forEach((bar) => revealObserver.observe(bar));
+  } catch (error) {
+    console.error("Reveal-on-scroll observer failed to initialize:", error);
+    revealImmediately();
+  }
+}
 
 updateBackToTop();
 updateActiveNavLink();
